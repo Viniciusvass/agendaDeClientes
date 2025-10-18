@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Agenda de clientes</h1>
+
+    <form id="formAgenda">
+        <label class="areaInput">Nome:</label>
+        <input id="inputNome" type="text" placeholder="Digite seu nome" required>
+
+        <label class="areaInput">Telefone</label>
+        <input id="inputTel" type="text" placeholder="Digite seu telefone" required>
+
+        <label class="areaInput">Endereço</label>
+        <input id="inputEnde" type="text" placeholder="Digite seu endereço" required>
+
+        <button id="butSubmit" type="submit">Adicionar contato</button>
+    </form>
+
+    <div id="agendaContatos"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
